@@ -1,0 +1,9 @@
+NAME="Muji OS Tria"
+PRETTY_NAME="Muji OS Tria"
+ID=muji-os-tria
+ID_LIKE=debian
+ANSI_COLOR="1;34;36"
+HOME_URL="https://github.com/MJN-Systems"
+SUPPORT_URL="https://github.com/MJN-Systems"
+BUG_REPORT_URL="https://github.com/MJN-Systems"
+VENDOR_NAME="MJN Systems"

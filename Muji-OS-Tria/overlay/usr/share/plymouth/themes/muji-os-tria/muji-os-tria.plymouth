@@ -1,0 +1,7 @@
+[Plymouth Theme]
+Name=Muji OS Tria
+Description=Muji OS Tria startup display by MJN Systems
+ModuleName=script
+[script]
+ImageDir=/usr/share/plymouth/themes/muji-os-tria
+ScriptFile=/usr/share/plymouth/themes/muji-os-tria/muji-os-tria.script

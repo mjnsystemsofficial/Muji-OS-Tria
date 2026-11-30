@@ -1,0 +1,8 @@
+wall = Image("wallpaper.png");
+logo = Image("logo.png");
+ww = Window.GetWidth(); wh = Window.GetHeight();
+wall_sprite = Sprite(wall); wall_sprite.SetZ(-10);
+logo_sprite = Sprite(logo);
+logo_sprite.SetX((ww-logo.GetWidth())/2); logo_sprite.SetY((wh-logo.GetHeight())/2-55); logo_sprite.SetZ(10);
+brand = Image.Text("MJN Systems", 0.06, 0.17, 0.40);
+brand_sprite = Sprite(brand); brand_sprite.SetX((ww-brand.GetWidth())/2); brand_sprite.SetY((wh+logo.GetHeight())/2+35);
