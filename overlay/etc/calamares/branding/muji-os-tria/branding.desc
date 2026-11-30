@@ -1,0 +1,29 @@
+---
+componentName: muji-os-tria
+welcomeStyleCalamares: true
+welcomeExpandingLogo: true
+strings:
+  productName: "Muji OS Tria"
+  shortProductName: "Muji OS Tria"
+  version: "1.0"
+  shortVersion: "1.0"
+  versionedName: "Muji OS Tria 1.0"
+  shortVersionedName: "Muji OS Tria 1.0"
+  bootloaderEntryName: "Muji OS Tria"
+  productUrl: "https://github.com/MJN-Systems"
+images:
+  productLogo: "logo.png"
+  productIcon: "logo.png"
+  productWelcome: "wallpaper.png"
+slideshow: "show.qml"
+style:
+  sidebarBackground: "#102b68"
+  sidebarText: "#ffffff"
+  sidebarTextSelect: "#08a8d1"
+  sidebarSelect: "#edf8fc"
+  windowBackground: "#f7fbff"
+  windowText: "#17304b"
+  buttonBackground: "#102b68"
+  buttonText: "#ffffff"
+  highlight: "#08a8d1"
+  font: "Noto Sans"

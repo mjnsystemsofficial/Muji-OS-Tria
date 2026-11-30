@@ -1,0 +1,1 @@
+Branding files are included in this repository. Source logos are cropped from the provided reference without altering their artwork. The wallpapers are white-based, minimal layouts. logo.png is the transparent logo asset expected by build.sh. Replace only if you intend to use your own original logo file.

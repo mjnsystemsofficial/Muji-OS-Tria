@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Install Muji OS Tria
+Comment=Install Muji OS Tria by MJN Systems
+Exec=pkexec calamares
+Icon=/usr/share/pixmaps/muji-os-tria-logo.png
+Terminal=false
+Categories=System;

@@ -1,0 +1,48 @@
+#!/usr/bin/env bash
+set -euo pipefail
+export DEBIAN_FRONTEND=noninteractive
+cat > /etc/os-release <<'OSREL'
+NAME="Muji OS Tria"
+PRETTY_NAME="Muji OS Tria"
+ID=muji-os-tria
+ID_LIKE=debian
+ANSI_COLOR="1;34;36"
+HOME_URL="https://github.com/MJN-Systems"
+SUPPORT_URL="https://github.com/MJN-Systems"
+BUG_REPORT_URL="https://github.com/MJN-Systems"
+VENDOR_NAME="MJN Systems"
+OSREL
+cat > /etc/lsb-release <<'LSB'
+DISTRIB_ID=Muji_OS_Tria
+DISTRIB_RELEASE=1.0
+DISTRIB_CODENAME=tria
+DISTRIB_DESCRIPTION="Muji OS Tria"
+LSB
+printf 'Muji OS Tria\n' > /etc/issue
+printf 'Muji OS Tria\n' > /etc/issue.net
+printf 'muji-os-tria\n' > /etc/hostname
+cat > /etc/hosts <<'HOSTS'
+127.0.0.1 localhost
+127.0.1.1 muji-os-tria
+::1 localhost ip6-localhost ip6-loopback
+HOSTS
+cat > /usr/share/applications/install-muji-os-tria.desktop <<'DESKTOP'
+[Desktop Entry]
+Type=Application
+Name=Install Muji OS Tria
+Comment=Install Muji OS Tria by MJN Systems
+Exec=pkexec calamares
+Icon=/usr/share/pixmaps/muji-os-tria-logo.png
+Terminal=false
+Categories=System;
+StartupNotify=true
+DESKTOP
+install -d -m 0755 /etc/skel/Desktop
+cp /usr/share/applications/install-muji-os-tria.desktop /etc/skel/Desktop/
+chmod 0755 /etc/skel/Desktop/install-muji-os-tria.desktop
+plymouth-set-default-theme muji-os-tria
+update-initramfs -u
+systemctl set-default graphical.target
+systemctl enable lightdm
+systemctl enable NetworkManager
+systemctl enable bluetooth
